@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../TestLora_RX"
+		},
+		{
+			"name": "Lora_Rx_V2",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
